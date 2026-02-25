@@ -27,3 +27,11 @@ Raised by:
 * GetLeaderboardPos() If the function was called with no results to show (and therefore no leaderboard)
 * GetPoints() If the function was called outside a game
 * GetFinalRanking() If the function was called while the game is running (and it is not showing the final ranks)
+
+# NameratorError
+Errors related to the random name generator function. These can be:
+* You haven't rolled at least once
+* You have zero rolls left
+
+Raised by:
+* Namerator()
